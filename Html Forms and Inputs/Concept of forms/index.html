@@ -1,0 +1,57 @@
+
+<!--
+Concept of HTML Form:
+
+- A form is an HTML element used to collect user input.
+- It contains input fields like text boxes, radio buttons, checkboxes, dropdowns, etc.
+- Importance:
+   1. Collects data from users (e.g., login, registration, feedback).
+   2. Allows user interaction with the website.
+   3. Sends data to server using methods like GET or POST.
+   4. Enables validation and dynamic behavior with JavaScript.
+- Without forms, websites would be static and non-interactive.
+
+Below is a simple HTML form example (User Registration Form).
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Form Example</title>
+</head>
+<body>
+  <h2>User Registration Form</h2>
+  <!-- Form starts here -->
+  <form action="/submit" method="post">
+    <!-- Text input -->
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="fullname" required>
+    <br><br>
+
+    <!-- Email input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <!-- Password input -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+
+    <!-- Radio buttons -->
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <br><br>
+
+    <!-- Checkbox -->
+    <input type="checkbox" name="agree" required> I agree to the Terms & Conditions
+    <br><br>
+
+    <!-- Submit button -->
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>

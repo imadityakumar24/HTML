@@ -1,0 +1,42 @@
+<!--
+Concept: Using <source> for Alternative Media Files
+
+- <source> lets you specify multiple media files for one <audio> or <video>.
+- Browser will try the first supported format and ignore the rest.
+- Important attributes:
+   • src   → path to the file
+   • type  → MIME type (like video/mp4, audio/mpeg)
+   • media → (optional) conditions, e.g., screen size
+
+Why important?
+✔ Ensures cross-browser compatibility.
+✔ Provides fallback if one format isn’t supported.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Source Element Example</title>
+</head>
+
+<body>
+    <h2>Audio with Alternative Sources</h2>
+    <audio controls>
+        <source src="song.mp3" type="audio/mpeg">
+        <source src="song.ogg" type="audio/ogg">
+        Your browser does not support the audio tag.
+    </audio>
+
+    <h2>Video with Alternative Sources</h2>
+    <video width="400" height="250" controls>
+        <source src="movie.mp4" type="video/mp4">
+        <source src="movie.webm" type="video/webm">
+        <source src="movie.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+    </video>
+</body>
+
+</html>

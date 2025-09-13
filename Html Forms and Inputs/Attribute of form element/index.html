@@ -1,0 +1,55 @@
+
+<!--
+Concept: Attributes of Form Elements
+
+1. method      → Defines how data is sent (GET or POST).
+2. action      → URL where form data is submitted.
+3. target      → Where to display the response (_self, _blank, _parent, _top).
+4. novalidate  → Tells the browser NOT to validate form before submitting.
+5. enctype     → How data is encoded (important for file uploads).
+6. name        → Name of the form (can be used in JS).
+7. required    → Field must be filled before submitting.
+8. placeholder → Hint text inside input fields.
+
+Importance: These attributes control how forms behave and how data is collected/sent.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Attributes Example</title>
+</head>
+<body>
+  <h2>Form Attributes Demo</h2>
+
+  <!-- Form with attributes -->
+  <form 
+    name="registrationForm" 
+    action="/submit" 
+    method="post" 
+    target="_blank" 
+    enctype="multipart/form-data" 
+    novalidate
+  >
+    <!-- Name with required & placeholder -->
+    <label for="username">Name:</label>
+    <input type="text" id="username" name="username" required placeholder="Enter your name">
+    <br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+    <br><br>
+
+    <!-- File upload needs enctype="multipart/form-data" -->
+    <label for="resume">Upload Resume:</label>
+    <input type="file" id="resume" name="resume">
+    <br><br>
+
+    <!-- Submit -->
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

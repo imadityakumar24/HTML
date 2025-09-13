@@ -1,0 +1,41 @@
+<!--
+Concept: Attributes of Media Tags (audio & video)
+
+1. src       → Path/URL of the media file.
+2. width     → Width of the video player (works with <video>).
+3. height    → Height of the video player (works with <video>).
+4. alt       → Alternative text (not directly for <video>/<audio>, but used for <img>;
+               sometimes confused, instead we use <track> for captions in video).
+5. muted     → Starts media in muted mode.
+6. loop      → Repeats media continuously.
+7. autoplay  → Starts playing automatically (often needs muted in browsers).
+8. controls  → Shows play/pause, volume, seek bar controls.
+9. media     → Used inside <source> to specify media queries (like CSS media queries).
+               Helps load different files based on screen/device.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Attributes Example</title>
+</head>
+
+<body>
+    <h2>Audio Example</h2>
+    <audio src="sample-audio.mp3" controls loop muted autoplay>
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>Video Example</h2>
+    <video width="400" height="250" controls autoplay muted loop>
+        <!-- Multiple sources with media attribute -->
+        <source src="sample-video.mp4" type="video/mp4" media="screen and (min-width:600px)">
+        <source src="sample-video-small.mp4" type="video/mp4" media="screen and (max-width:599px)">
+        Your browser does not support the video tag.
+    </video>
+</body>
+
+</html>

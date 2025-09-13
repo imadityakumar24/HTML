@@ -1,0 +1,60 @@
+<!--
+Concept:
+
+- <form>  → container for user input fields.
+- <label> → text label that describes an input field.
+- <input> → single-line fields (text, email, password, etc.).
+- <textarea> → multi-line text input.
+- <select> → dropdown list with options.
+- <button> → clickable button to submit or reset.
+
+Importance:
+Forms collect data from users and send it to the server. They make websites interactive 
+(e.g., login, feedback, registration).
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Form Example</title>
+</head>
+<body>
+  <h2>Simple Feedback Form</h2>
+
+  <!-- Form starts -->
+  <form action="/submit" method="post">
+    
+    <!-- Input (text) -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="username" required>
+    <br><br>
+
+    <!-- Input (email) -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="useremail" required>
+    <br><br>
+
+    <!-- Textarea -->
+    <label for="message">Your Feedback:</label><br>
+    <textarea id="message" name="usermessage" rows="4" cols="40"></textarea>
+    <br><br>
+
+    <!-- Select -->
+    <label for="rating">Rate Us:</label>
+    <select id="rating" name="userrating">
+      <option value="excellent">Excellent</option>
+      <option value="good">Good</option>
+      <option value="average">Average</option>
+      <option value="poor">Poor</option>
+    </select>
+    <br><br>
+
+    <!-- Button -->
+    <button type="submit">Submit</button>
+  </form>
+  <!-- Form ends -->
+
+</body>
+</html>

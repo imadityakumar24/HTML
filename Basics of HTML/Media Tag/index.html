@@ -1,0 +1,39 @@
+
+<!-- 
+Topic: Working with Media Tags - img, video, audio
+
+Explanation:
+1. <img> → Used to display images. Needs "src" (image path) and "alt" (alternative text).
+2. <video> → Used to embed videos. Needs "controls" attribute to show play/pause buttons.
+3. <audio> → Used to embed audio files. Needs "controls" attribute to play sound.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Tags Example</title>
+</head>
+<body>
+
+    <!-- Image Example -->
+    <h2>Image Example</h2>
+    <img src="https://via.placeholder.com/200" alt="Sample Image">
+
+    <!-- Video Example -->
+    <h2>Video Example</h2>
+    <video width="320" height="240" controls>
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Audio Example -->
+    <h2>Audio Example</h2>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+
+</body>
+</html>

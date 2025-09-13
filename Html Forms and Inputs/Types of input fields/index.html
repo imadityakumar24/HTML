@@ -1,0 +1,73 @@
+
+<!--
+Concept:
+
+<input> is the most used tag inside forms.
+It has a "type" attribute that defines the kind of input control.
+
+Common types:
+- text     → single-line text input
+- checkbox → true/false choice
+- radio    → select one option from a group
+- color    → choose a color
+- file     → upload a file
+- tel      → telephone number
+- date     → select a date
+- number   → numeric input
+- range    → slider for selecting value in a range
+- submit   → submit form button
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Types of Input Fields</title>
+</head>
+<body>
+  <h2>Input Field Examples</h2>
+
+  <form>
+    <!-- Text -->
+    <label>Text: </label>
+    <input type="text" name="username"><br><br>
+
+    <!-- Checkbox -->
+    <label>Subscribe: </label>
+    <input type="checkbox" name="subscribe"> Yes<br><br>
+
+    <!-- Radio -->
+    <label>Gender: </label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female<br><br>
+
+    <!-- Color -->
+    <label>Choose Color: </label>
+    <input type="color" name="favcolor"><br><br>
+
+    <!-- File -->
+    <label>Upload File: </label>
+    <input type="file" name="myfile"><br><br>
+
+    <!-- Tel -->
+    <label>Phone: </label>
+    <input type="tel" name="phone" placeholder="123-456-7890"><br><br>
+
+    <!-- Date -->
+    <label>Date of Birth: </label>
+    <input type="date" name="dob"><br><br>
+
+    <!-- Number -->
+    <label>Age: </label>
+    <input type="number" name="age" min="1" max="100"><br><br>
+
+    <!-- Range -->
+    <label>Volume: </label>
+    <input type="range" name="volume" min="0" max="100"><br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit Form">
+  </form>
+</body>
+</html>

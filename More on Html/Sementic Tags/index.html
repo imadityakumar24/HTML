@@ -1,0 +1,93 @@
+
+<!-- 
+Topic: Understanding Semantic Tags in HTML (article, section, main, aside, form, footer, header, details, figure)
+
+Explanation:
+Semantic tags give *meaning* to the structure of a webpage.
+1. <header> → Top part of page (logo, navigation, intro).
+2. <main> → Main content of the page (only one per page).
+3. <section> → Groups related content into a section.
+4. <article> → Self-contained content (blog, news, post).
+5. <aside> → Sidebar content (ads, related links).
+6. <form> → User input form.
+7. <footer> → Bottom part of page (copyright, contact info).
+8. <details> → Creates expandable/collapsible content.
+9. <figure> → Groups images/illustrations with captions.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Tags Example</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Blog</h1>
+        <nav>
+            <a href="#">Home</a> | 
+            <a href="#">Articles</a> | 
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Section -->
+        <section>
+            <h2>Latest Articles</h2>
+
+            <!-- Article -->
+            <article>
+                <h3>Why Learn HTML?</h3>
+                <p>HTML is the foundation of web development.</p>
+            </article>
+
+            <article>
+                <h3>Understanding Semantic Tags</h3>
+                <p>Semantic tags make the webpage more meaningful and SEO-friendly.</p>
+            </article>
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <h3>Related Links</h3>
+            <ul>
+                <li><a href="#">Learn CSS</a></li>
+                <li><a href="#">Learn JavaScript</a></li>
+            </ul>
+        </aside>
+
+        <!-- Form -->
+        <section>
+            <h2>Contact Us</h2>
+            <form>
+                <label>Name: <input type="text" name="name"></label><br><br>
+                <label>Email: <input type="email" name="email"></label><br><br>
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+        <!-- Details -->
+        <details>
+            <summary>Click here to learn more</summary>
+            <p>This section provides extra information when expanded.</p>
+        </details>
+
+        <!-- Figure -->
+        <figure>
+            <img src="https://via.placeholder.com/200" alt="Sample Image">
+            <figcaption>Figure: Sample placeholder image</figcaption>
+        </figure>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 My Blog. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

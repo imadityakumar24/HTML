@@ -1,0 +1,50 @@
+
+<!--
+Concept: <audio> and <video> tags in HTML
+
+- <audio> → Used to embed sound/music in a webpage.
+   Attributes:
+     • controls → shows play/pause buttons.
+     • autoplay → starts playing automatically.
+     • loop → repeats the audio.
+     • muted → starts muted.
+     • src → audio file source.
+
+- <video> → Used to embed video in a webpage.
+   Attributes:
+     • controls → shows play/pause buttons.
+     • autoplay → starts playing automatically.
+     • loop → repeats the video.
+     • muted → starts muted (useful with autoplay).
+     • width / height → size of video.
+     • poster → image shown before playing.
+     • src → video file source.
+
+Importance:
+These tags allow multimedia (sound + video) directly inside webpages 
+without plugins (like Flash). They make sites more interactive.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio and Video Example</title>
+</head>
+<body>
+  <h2>Audio Example</h2>
+  <!-- Audio tag -->
+  <audio controls>
+    <source src="sample-audio.mp3" type="audio/mpeg">
+    Your browser does not support the audio tag.
+  </audio>
+
+  <h2>Video Example</h2>
+  <!-- Video tag -->
+  <video width="400" height="250" controls poster="thumbnail.jpg">
+    <source src="sample-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</body>
+</html>

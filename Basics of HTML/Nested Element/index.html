@@ -1,0 +1,51 @@
+
+<!-- 
+Topic: Understanding Concept of Nested Elements in HTML
+
+Explanation:
+1. Nested elements mean placing one HTML element inside another.
+2. Example: A <p> can contain <b>, <i>, or <span> tags inside it.
+3. HTML structure is like a tree → parent element contains child elements.
+4. Helps organize content and apply styles/structure properly.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Elements Example</title>
+</head>
+<body>
+
+    <!-- Example 1: Heading with span inside -->
+    <h1>Welcome to <span style="color: blue;">My Website</span></h1>
+
+    <!-- Example 2: Paragraph with bold and italic nested -->
+    <p>
+        This is a <b>bold</b> word and this is an <i>italic</i> word.  
+        We can also <span style="color: red;">highlight text using span</span>.
+    </p>
+
+    <!-- Example 3: List nested inside another list -->
+    <h2>Subjects</h2>
+    <ul>
+        <li>Science
+            <ul>
+                <li>Physics</li>
+                <li>Chemistry</li>
+                <li>Biology</li>
+            </ul>
+        </li>
+        <li>Mathematics</li>
+        <li>English</li>
+    </ul>
+
+    <!-- Example 4: Div (parent) containing heading + paragraph (children) -->
+    <div>
+        <h3>About Me</h3>
+        <p>Hello, I am learning <b>HTML</b> and <i>CSS</i>.</p>
+    </div>
+
+</body>
+</html>

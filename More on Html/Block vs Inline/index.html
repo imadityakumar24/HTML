@@ -1,0 +1,49 @@
+<!-- 
+Topic: Differentiating Between Block and Inline Elements
+
+Explanation:
+1. Block Elements:
+   - Always start on a new line.
+   - Take up full width available.
+   - Examples: <div>, <p>, <h1> to <h6>, <section>, <article>.
+   - Useful for structuring layouts.
+
+2. Inline Elements:
+   - Do NOT start on a new line.
+   - Only take up as much width as needed.
+   - Examples: <span>, <a>, <img>, <b>, <i>.
+   - Useful for styling part of text or adding inline content.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block vs Inline Elements</title>
+</head>
+<body>
+
+    <h2>Block Elements Example</h2>
+    <p>This is a paragraph (block element). It starts on a new line.</p>
+    <div style="background-color: lightblue;">This is a div (block element).</div>
+    <h3>This is a heading (block element).</h3>
+
+    <h2>Inline Elements Example</h2>
+    <p>
+        This is a <span style="color: red;">span (inline element)</span> inside a paragraph.  
+        Here is an <a href="#">anchor (inline element)</a>.  
+        <b>Bold text</b> and <i>italic text</i> are also inline.
+    </p>
+
+    <h2>Visual Difference</h2>
+    <!-- Block Elements (each takes a new line) -->
+    <div style="background-color: lightgreen;">Block 1</div>
+    <div style="background-color: lightcoral;">Block 2</div>
+
+    <!-- Inline Elements (stay in same line) -->
+    <span style="background-color: yellow;">Inline 1</span>
+    <span style="background-color: pink;">Inline 2</span>
+
+</body>
+</html>
